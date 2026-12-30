@@ -1,0 +1,5 @@
+*
+!.gitignore
+!portfolio-documents/
+!portfolio-documents/**/
+!portfolio-documents/**/.gitkeep
